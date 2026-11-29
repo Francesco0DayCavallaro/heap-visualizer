@@ -193,13 +193,6 @@ LD_LIBRARY_PATH=. ./heapviz -p <PID> -a glibc -f json -P | python3 -m json.tool
 | `heap_corruption` | Overflow, UAF, double-free | Detection (manual) |
 | `jemalloc` | Requires `-ljemalloc` | Jemalloc structures |
 
-## CI/CD
-
-GitHub Actions (`.github/workflows/ci.yml`):
-- **Ubuntu**: Build + test + static analysis (cppcheck)
-- **macOS**: Build verification
-- **Windows**: Cross-compile syntax check
-
 ## License
 
 MIT
